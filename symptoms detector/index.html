@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CareSync - Health Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>CareSync</h1>
+        <span>Health Assistant</span>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Select Your Symptoms</h2>
+            <div id="symptomList" class="symptom-grid"></div>
+            <button class="primary-btn" onclick="detectDisease()">
+                Analyze Symptoms
+            </button>
+        </section>
+
+        <section id="results" class="results-section"></section>
+        <section class="card">
+    <h3>Nearby Hospitals</h3>
+    <div id="hospitalList"></div>
+</section>
+
+        <section class="card history">
+            <div class="history-header">
+                <h3>Previous Checks</h3>
+                <button class="clear-btn" onclick="clearHistory()">Clear</button>
+            </div>
+            <ul id="historyList"></ul>
+        </section>
+
+    </main>
+<footer class="footer">
+    <p>
+        ⚠️ This application is for educational purposes only.
+        Please consult a qualified doctor for proper diagnosis and further examination.
+    </p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
